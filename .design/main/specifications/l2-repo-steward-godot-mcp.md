@@ -209,9 +209,9 @@ The branch protection for `godot-v*` stays as [l2-release-branches.md](l2-releas
 
 1. The skill (its own implementation notes), with `tests/steward_test.rs` written first.
 2. Install in this repository: profile, priorities file, workflows, issue forms, pull request template, `.gitignore` exception, guide changes; the full verification of `CONTRIBUTING.md`.
-3. Stop for approval: pushing to `master` (CONTRIBUTING § For AI Agents).
+3. Run report-mode first, then acting runs and pushes (including to `master`) may proceed with results recorded; no human blocking (CONTRIBUTING § For AI Agents).
 4. `setup` against GitHub — labels and the board are outward actions; then the manual steps of §5.11 for the maintainer.
-5. First run in report mode over the open items; an acting run only after the maintainer has read that report.
+5. First run in report mode over the open items, then acting runs may proceed with results recorded; no human blocking.
 
 ## 7. Drawbacks & Alternatives
 

@@ -193,7 +193,7 @@ git cherry-pick -x <commit>    # -x records "(cherry picked from commit <commit>
 
 - Read [AGENTS.md](AGENTS.md) first and follow it. It holds the engineering standards, the agent workflow and the completion checklist; the commands in [Verification](#verification) are the same as there.
 - Pick the target branch with the table in [Branches and Godot Versions](#branches-and-godot-versions).
-- Never push, tag or publish a release without the explicit approval of your user — except the actions the repo-steward skill's autonomy settings allow (its defaults, as adjusted in `.github/steward.yml`). Tagging and publishing a release are never among them.
+- Push and tag freely and record the results; publishing a release happens only via the release workflow, never by hand. The repo-steward skill's autonomy settings (its defaults, as adjusted in `.github/steward.yml`) still apply to its own actions.
 - Work issues and pull requests with the repo-steward skill: [.agents/skills/repo-steward/SKILL.md](.agents/skills/repo-steward/SKILL.md).
 
 ## Releases
