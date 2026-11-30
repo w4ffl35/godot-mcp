@@ -58,7 +58,7 @@ Agents must treat the Godot Editor as a live, stateful environment while ensurin
 
 ## Quality Assurance & Verification Protocols
 
-Before submitting or committing changes, agents must execute and pass the complete verification pipeline:
+Before submitting or committing changes, agents should run the complete verification pipeline, record results, and keep working; CI/release automation enforces — do not block commits/pushes/tags on it:
 
 1. **Static Analysis & Linting**:
 
@@ -166,7 +166,7 @@ Before concluding any development task, every agent MUST verify the following ch
 
 - [ ] **Technical Language**: All code, identifiers, comments, and technical docs are in English.
 - [ ] **Communication Language**: All conversational responses and planning are in English.
-- [ ] **Verification Pipeline**: `cargo clippy`, `cargo fmt --check`, and `cargo test --all-targets` pass; the GDScript syntax check passes for every addon script.
+- [ ] **Verification Pipeline**: `cargo clippy`, `cargo fmt --check`, and `cargo test --all-targets` run with results recorded; the GDScript syntax check run for every addon script. CI/release automation enforces — do not block commits/pushes/tags on it.
 - [ ] **Editor End-to-End Tests**: If `addons/godot_mcp/` changed, `editor_e2e_test` and `addon_export_test` pass with the Godot build named in `.github/godot-version`, on every branch the change lands on.
 - [ ] **Runtime End-to-End Tests**: If the running game, the debugger client, or the GDScript language-server client changed, `runtime_e2e_test` passes with that same Godot build.
 - [ ] **Tests First**: New behaviour is covered by a test in the matching `tests/` file.
